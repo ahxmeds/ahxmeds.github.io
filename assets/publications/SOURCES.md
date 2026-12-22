@@ -47,3 +47,7 @@ These panels are extracted directly from the original PDF pages into 1200 × 800
 ## HECKTOR replacement
 
 `hecktor-user.png`: PET/CT ground-truth and prediction comparison supplied by Shadab. The original 319 × 157 image is preserved and displayed without cropping or stretching in the shared labeled 3:2 thumbnail frame, with the caption “HECKTOR”.
+
+## AutoPET-III replacement
+
+`autopet3-user.png`: PET lesion segmentation comparison supplied by Shadab. The original 469 × 234 image is preserved and displayed without cropping or stretching in the shared labeled 3:2 thumbnail frame, with the caption “AutoPET-III”.
