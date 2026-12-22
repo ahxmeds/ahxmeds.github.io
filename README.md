@@ -23,3 +23,5 @@ For the address `https://ahxmeds.github.io/`, use a repository named `ahxmeds.gi
 The website is published at https://ahxmeds.github.io/.
 
 Paper thumbnails use a 3:2 frame, preserving source proportions. The supplied replacement diagrams are saved at 1200 × 800 pixels and desktop thumbnails display at 400 × 267 pixels. Sources are recorded in `assets/publications/SOURCES.md`. Papers can belong to several categories.
+
+Publication source buttons distinguish the published Journal (or Proceedings/Chapter) from its arXiv preprint, where available. Both AutoPET entries and the HECKTOR chapter use citation-only rows without thumbnails.

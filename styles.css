@@ -6,3 +6,6 @@
 
 /* Two full-width rows of publication category tabs. */
 .publication-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:0;border-bottom:1px solid var(--muted)}.publication-tabs button,.publication-tabs button:first-child{font-size:20px;line-height:1.35;padding:14px 10px;text-align:center;white-space:normal;min-width:0;display:flex;justify-content:center;align-items:center;min-height:62px}.publication-tabs button[aria-selected="true"]{font-weight:700}@media(max-width:575px){.publication-tabs button,.publication-tabs button:first-child{font-size:15px;padding:12px 6px;min-height:66px}}
+
+/* Citation-only entries use the full publication column. */
+.publication-no-thumbnail{grid-template-columns:minmax(0,1fr)}
