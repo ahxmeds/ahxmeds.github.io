@@ -43,3 +43,7 @@ These panels are extracted directly from the original PDF pages into 1200 × 800
 ## Cascaded DLBCL network
 
 `cascaded.svg`: Figure 1 (the three-step slice classification, tumor detection, and segmentation pipeline), page 2, extracted directly from https://arxiv.org/pdf/2403.07092. Published version: https://doi.org/10.1117/12.2612684, Medical Imaging 2022: Image Processing, Proc. SPIE 12032, 120323M (2022). The figure is preserved as an SVG crop and displayed in the same labeled 3:2 thumbnail frame as the other projects.
+
+## HECKTOR replacement
+
+`hecktor-user.png`: PET/CT ground-truth and prediction comparison supplied by Shadab. The original 319 × 157 image is preserved and displayed without cropping or stretching in the shared labeled 3:2 thumbnail frame, with the caption “HECKTOR”.
