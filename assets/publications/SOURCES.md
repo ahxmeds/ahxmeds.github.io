@@ -32,3 +32,10 @@ Desktop thumbnail frames are 400 × 266⅔ CSS pixels. On narrow screens, thumbn
 ## Journal-article replacement
 
 `synthetic-journal.jpg`: Figure 3 from de Bourbon et al., Medical Physics 52(6), 3994–4007 (2025), https://doi.org/10.1002/mp.17694; open-access copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC12149679/. Replaces the conference-abstract thumbnail in the displayed publication list. Full figure fitted in a 1200 × 800 frame.
+
+## Focused panel selections
+
+- `dawn-inverse.svg`: only the right-hand “Flow Matching Path for Inverse Problem” panel of Figure 1, page 7, from https://arxiv.org/pdf/2412.04766.
+- `magnetic-cell.svg`: only the top-row “Unrolled Dictionary” cell of Figure 2, page 11, from https://arxiv.org/pdf/2502.05451.
+
+These panels are extracted directly from the original PDF pages into 1200 × 800 SVG frames, preserving the source figures and their aspect ratios.
