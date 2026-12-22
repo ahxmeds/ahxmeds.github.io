@@ -17,3 +17,7 @@
 .thumbnail-label{display:block;font-family:Roboto,sans-serif;font-size:22px;font-weight:700;line-height:1.2;text-align:center;color:#24344d}
 .publication-thumbnail-labeled:hover{text-decoration:none}
 @media(max-width:575px){.thumbnail-label{font-size:20px}}
+
+/* Keep the main navigation at least as large as publication category tabs. */
+.site-header nav a{font-size:20px}
+@media(max-width:575px){.site-header .nav-container{padding-left:0;padding-right:0}.site-header nav a{font-size:15px;padding:6px 2px}}
