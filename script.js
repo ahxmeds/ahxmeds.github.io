@@ -27,7 +27,7 @@ document.querySelectorAll('section[id]').forEach(section => observer.observe(sec
 const dialog = document.querySelector('#search-dialog');
 const search = document.querySelector('#site-search');
 const results = document.querySelector('#search-results');
-const searchable = [...document.querySelectorAll('.publication, .timeline-card, .service-grid > div, .biography, .video-presentation')];
+const searchable = [...document.querySelectorAll('.publication, .timeline-card, .service-grid > div, .biography')];
 document.querySelector('.search-toggle').addEventListener('click', () => { dialog.showModal(); search.focus(); });
 document.querySelector('.search-close').addEventListener('click', () => dialog.close());
 search.addEventListener('input', () => {
@@ -37,10 +37,38 @@ search.addEventListener('input', () => {
   const matches = searchable.filter(item => item.textContent.toLowerCase().includes(query));
   matches.forEach(item => {
     const link = document.createElement('a');
-    link.href = `#${item.closest('section').id}`;
+    link.href = `#${item.id || item.closest('section').id}`;
     link.textContent = item.querySelector('h2,h3')?.textContent || item.querySelector('p a')?.textContent || item.textContent.trim().slice(0, 120);
-    link.addEventListener('click', () => dialog.close());
+    link.addEventListener('click', () => { if (item.classList.contains('publication')) setPublicationCategory('all'); dialog.close(); });
     results.append(link);
   });
   if (!matches.length) results.textContent = 'No results found.';
+});
+
+const publicationTabs = [...document.querySelectorAll('.publication-tabs [role="tab"]')];
+const publicationPanel = document.querySelector('#publication-panel');
+function setPublicationCategory(category) {
+  publicationTabs.forEach(tab => {
+    const active = tab.dataset.category === category;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+  });
+  publicationPanel.setAttribute('aria-labelledby', `tab-${category}`);
+  document.querySelectorAll('.publication').forEach(paper => {
+    paper.hidden = category !== 'all' && !paper.dataset.categories.split(' ').includes(category);
+  });
+}
+publicationTabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => setPublicationCategory(tab.dataset.category));
+  tab.addEventListener('keydown', event => {
+    let next;
+    if (event.key === 'ArrowRight') next = (index + 1) % publicationTabs.length;
+    else if (event.key === 'ArrowLeft') next = (index - 1 + publicationTabs.length) % publicationTabs.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = publicationTabs.length - 1;
+    else return;
+    event.preventDefault();
+    publicationTabs[next].focus();
+    setPublicationCategory(publicationTabs[next].dataset.category);
+  });
 });
