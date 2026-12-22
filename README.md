@@ -27,4 +27,4 @@ Publication source buttons distinguish the published Journal (or Proceedings/Cha
 
 The supplied CV is not distributed with the published website. The separate Contact section and CV download controls have been removed.
 
-Figures with wide white margins use a tighter SVG viewport over the original image and a short method label inside the same 3:2 thumbnail frame. Original paper pixels and figure content are preserved.
+Every displayed publication thumbnail uses a fitted SVG viewport over the original image and a short method or project label inside the same 3:2 frame. Original paper pixels and figure content are preserved.
