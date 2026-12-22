@@ -12,7 +12,6 @@ Run `python3 -m http.server 8000` in this directory, then open http://localhost:
 - `styles.css`: layout, colors, and responsive styles.
 - `script.js`: publication category tabs, theme preference, website search, and navigation state.
 - The portrait uses the public GitHub avatar with an initials fallback. Replace the image URL with a local image in `assets/` to use a preferred portrait.
-- `assets/Shadab_Ahamed_CV.pdf`: downloadable CV supplied by Shadab; replace this file to update it.
 
 The supplied CV provides additional research, career, education, teaching, and service details. Content was also adapted from https://github.com/ahxmeds and the linked project READMEs. Selected papers are not a complete publication list. Social icons are inline SVGs. The mountain background is intentionally omitted.
 
@@ -25,3 +24,7 @@ The website is published at https://ahxmeds.github.io/.
 Paper thumbnails use a 3:2 frame, preserving source proportions. The supplied replacement diagrams are saved at 1200 × 800 pixels and desktop thumbnails display at 400 × 267 pixels. Sources are recorded in `assets/publications/SOURCES.md`. Papers can belong to several categories.
 
 Publication source buttons distinguish the published Journal (or Proceedings/Chapter) from its arXiv preprint, where available. Both AutoPET entries and the HECKTOR chapter use citation-only rows without thumbnails.
+
+The supplied CV is not distributed with the published website. The separate Contact section and CV download controls have been removed.
+
+Figures with wide white margins use a tighter SVG viewport over the original image and a short method label inside the same 3:2 thumbnail frame. Original paper pixels and figure content are preserved.
