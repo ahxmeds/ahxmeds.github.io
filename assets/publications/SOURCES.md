@@ -39,3 +39,7 @@ Desktop thumbnail frames are 400 × 266⅔ CSS pixels. On narrow screens, thumbn
 - `magnetic-cell.svg`: only the top-row “Unrolled Dictionary” cell of Figure 2, page 11, from https://arxiv.org/pdf/2502.05451.
 
 These panels are extracted directly from the original PDF pages into 1200 × 800 SVG frames, preserving the source figures and their aspect ratios.
+
+## Cascaded DLBCL network
+
+`cascaded.svg`: Figure 1 (the three-step slice classification, tumor detection, and segmentation pipeline), page 2, extracted directly from https://arxiv.org/pdf/2403.07092. Published version: https://doi.org/10.1117/12.2612684, Medical Imaging 2022: Image Processing, Proc. SPIE 12032, 120323M (2022). The figure is preserved as an SVG crop and displayed in the same labeled 3:2 thumbnail frame as the other projects.
