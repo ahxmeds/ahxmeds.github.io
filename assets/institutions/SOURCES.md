@@ -9,3 +9,9 @@ Original logos used to identify past and present affiliations. Artwork is displa
 - `microsoft.svg`: https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg
 
 Huawei uses the original petals vector path with the wordmark omitted. IISc uses a fitted SVG viewport over the original transparent seal to remove its outer empty margins.
+
+## Earlier research affiliations
+
+- `rbccps.png`: official centre GitHub organization avatar, https://avatars.githubusercontent.com/u/30467909?v=4; organization: https://github.com/rbccps-iisc.
+- `mpipks.svg`: original inline institute logo from https://www.pks.mpg.de/.
+- `imsc.png`: IMSc institutional logo, https://www.pngaaa.com/api-download/2216864 (source page: https://www.pngaaa.com/detail/2216864); original identity described at https://imsc.res.in/imsc_logo. Used on this non-commercial academic website.
