@@ -28,3 +28,7 @@ All thumbnails use a 3:2 frame. Original extracts are 600 × 400 JPEGs; the two 
 - `multiscale-v2.jpg`: complete multiscale training diagram supplied by Shadab.
 
 Desktop thumbnail frames are 400 × 266⅔ CSS pixels. On narrow screens, thumbnails stack above the citation and use the available width (up to 400 pixels on tablets). Diagrams use contain sizing without cropping or stretching.
+
+## Journal-article replacement
+
+`synthetic-journal.jpg`: Figure 3 from de Bourbon et al., Medical Physics 52(6), 3994–4007 (2025), https://doi.org/10.1002/mp.17694; open-access copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC12149679/. Replaces the conference-abstract thumbnail in the displayed publication list. Full figure fitted in a 1200 × 800 frame.
