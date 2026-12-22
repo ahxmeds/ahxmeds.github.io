@@ -1,6 +1,6 @@
 # Publication thumbnail sources
 
-All thumbnails are 600 × 400 JPEGs (3:2). Figures are rendered or extracted from the corresponding paper and fitted on a white canvas without stretching. Copyright remains with the original authors/publishers. Each thumbnail links to its publication.
+All thumbnails use a 3:2 frame. Original extracts are 600 × 400 JPEGs; the two user-supplied replacements are 1200 × 800 JPEGs for sharper display. Figures are rendered or extracted from the corresponding paper and fitted on a white canvas without stretching. Copyright remains with the original authors/publishers. Each thumbnail links to its publication.
 
 | File | Source | Selection |
 | --- | --- | --- |
@@ -21,3 +21,10 @@ All thumbnails are 600 × 400 JPEGs (3:2). Figures are rendered or extracted fro
 | thyroid.jpg | https://arxiv.org/pdf/2407.10336 | Figure 1, page 2 |
 | synthetic.jpg | https://jnm.snmjournals.org/content/65/supplement_2/242549.abstract | Figure 1 from the conference abstract |
 | rkky.jpg | https://arxiv.org/pdf/1709.08241 | Figure 1, page 1 |
+
+## User-supplied replacements
+
+- `preconditioned-v2.jpg`: complete diagram supplied by Shadab, replacing the earlier paper crop.
+- `multiscale-v2.jpg`: complete multiscale training diagram supplied by Shadab.
+
+Desktop thumbnail frames are 400 × 266⅔ CSS pixels. On narrow screens, thumbnails stack above the citation and use the available width (up to 400 pixels on tablets). Diagrams use contain sizing without cropping or stretching.
