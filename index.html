@@ -1,253 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shadab Ahamed | Research Portfolio</title>
-  <meta name="description" content="Personal academic website of Shadab Ahamed — AI researcher working on generative modeling, inverse problems, and scientific machine learning." />
-  <meta name="theme-color" content="#0f172a" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shadab Ahamed — Research Scientist at Huawei Canada. Generative modeling, diffusion and flow matching, inverse problems, and efficient deep learning.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Shadab Ahamed · Research Scientist</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a href="#home" class="brand">Shadab Ahamed</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="site-nav">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section id="home" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">AI Researcher · Scientific Machine Learning · Inverse Problems</p>
-          <h1>Building machine learning methods for imaging, geophysics, and science.</h1>
-          <p class="hero-text">
-            I work on generative modeling, flow matching, inverse problems, and deep learning for scientific imaging.
-            My research sits at the intersection of machine learning theory, practical algorithms, and high-impact applications.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#publications">View Publications</a>
-            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
-          </div>
-          <ul class="hero-links">
-            <li><a href="https://github.com/ahxmeds" target="_blank" rel="noreferrer">GitHub</a></li>
-            <li><a href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar</a></li>
-            <li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
-            <li><a href="mailto:your-email@domain.com">Email</a></li>
-          </ul>
-        </div>
-
-        <aside class="profile-card">
-          <div class="profile-photo">SA</div>
-          <h2>Shadab Ahamed</h2>
-          <p class="profile-role">Postdoctoral Researcher</p>
-          <p class="profile-org">University of British Columbia, Vancouver, Canada</p>
-          <div class="profile-meta">
-            <span>Generative Modeling</span>
-            <span>Multiscale Modeling</span>
-            <span>Inverse Problems</span>
-            <span>Medical Imaging</span>
-          </div>
-          <a class="btn btn-outline full-width" href="assets/Shadab_Ahamed_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
-        </aside>
-      </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><a class="wordmark" href="#about">Shadab Ahamed<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><button class="theme-toggle" aria-label="Switch to dark theme" title="Change color theme">◐</button></header>
+<main id="main" class="layout">
+  <aside class="profile" aria-label="Profile">
+    <div class="portrait"><span aria-hidden="true">sa.</span><img src="https://github.com/ahxmeds.png?size=460" alt="Shadab Ahamed" width="230" height="230"></div>
+    <h1>Shadab Ahamed</h1><p class="role">Research Scientist</p><p class="affiliation">Huawei Canada</p>
+    <p class="profile-note">Generative models.<br>Scientific foundations.<br>Real-world applications.</p>
+    <div class="social-links"><a href="mailto:shadab.ahamed@hotmail.com">Email <span>↗</span></a><a href="https://github.com/ahxmeds">GitHub <span>↗</span></a><a href="https://scholar.google.de/citations?user=1Q18o74AAAAJ&amp;hl=en">Scholar <span>↗</span></a><a href="https://www.linkedin.com/in/ahxmeds">LinkedIn <span>↗</span></a></div>
+    <a class="cv-download" href="assets/Shadab_Ahamed_CV.pdf" download>Download CV <span>↓</span></a>
+    <a class="profile-handle" href="https://github.com/ahxmeds">@ahxmeds</a>
+  </aside>
+  <div class="content">
+    <section id="about" class="about">
+      <p class="eyebrow"><span class="status-dot"></span> GENERATIVE AI & SCIENTIFIC MACHINE LEARNING</p>
+      <h2>Learning to generate.<br><span>Building to understand.</span></h2>
+      <p class="lead">I’m a Research Scientist at <a href="https://www.huawei.com/ca/">Huawei Canada</a>, working on diffusion and flow matching models for real-time, interactive video generation on mobile devices.</p>
+      <p>My research focuses on the foundations and applications of generative modeling, particularly how representation geometry and training dynamics shape optimization and generation quality. I work on controllable video generation, model distillation, compact architectures, and efficient training and inference. I’m especially interested in controllable 3D-aware world models and interactive visual simulation.</p>
+      <p>Previously, I was a postdoctoral researcher at the <a href="https://www.ubc.ca/">University of British Columbia</a>, where I also completed my PhD in Physics. My background spans inverse problems, medical imaging, image reconstruction, and efficient deep learning.</p>
+      <div class="interests"><span>Diffusion & flow matching</span><span>Interactive video & world models</span><span>Inverse problems</span><span>Efficient learning</span></div>
     </section>
+    <section id="research">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORATIONS & CONTRIBUTIONS</p><h2>Selected research<span>.</span></h2></div><a class="text-link" href="https://scholar.google.de/citations?user=1Q18o74AAAAJ&amp;hl=en">Google Scholar ↗</a></div>
+      <div class="filters" role="group" aria-label="Filter research"><button class="active" data-filter="all" aria-pressed="true">All work</button><button data-filter="generative" aria-pressed="false">Generative models</button><button data-filter="efficient" aria-pressed="false">Efficient learning</button></div>
+      <div class="papers">
+        <article class="paper" data-category="generative"><div class="paper-art flow" aria-hidden="true"><svg viewBox="0 0 180 130" fill="none"><path d="M12 20C80 20 70 100 168 30M12 40C70 40 85 80 168 50M12 65C70 65 100 65 168 70M12 90C80 90 90 50 168 90M12 110C80 110 80 30 168 110" stroke="currentColor" stroke-width="1.6"/></svg><span>Geometry → Dynamics</span></div><div class="paper-body"><p class="paper-venue">NEURIPS · 2026 · MAIN TRACK</p><h3><a href="https://arxiv.org/abs/2603.02337">Preconditioned Flow Matching</a></h3><p class="authors"><strong>S. Ahamed</strong>, E. Gal, M. S. R. Siddiqui, S. Ghyselincks, M. Eliasof, E. Haber</p><p>Improving flow matching by addressing the geometry of intermediate distributions and ill-conditioned training paths.</p><div class="paper-links"><a href="https://arxiv.org/abs/2603.02337">Paper ↗</a></div></div></article>
+        <article class="paper" data-category="generative"><div class="paper-art multiscale" aria-hidden="true"><i></i><i></i><i></i><span>Correct → Refine</span></div><div class="paper-body"><p class="paper-venue">SIAM JOURNAL ON SCIENTIFIC COMPUTING · 2026</p><h3><a href="https://arxiv.org/abs/2502.16445">Iterative Flow Matching – Path Correction and Gradual Refinement for Enhanced Generative Modeling</a></h3><p class="authors">E. Haber, <strong>S. Ahamed</strong>, M. S. R. Siddiqui, N. Zakariaei, M. Eliasof</p><div class="paper-links"><a href="https://arxiv.org/abs/2502.16445">Paper ↗</a></div></div></article>
 
-    <section id="about" class="section">
-      <div class="container section-grid about-grid">
-        <div>
-          <p class="section-label">About</p>
-          <h2>A concise academic homepage with your research at the center.</h2>
-        </div>
-        <div>
-          <p>
-            I am a researcher working on deep learning for generative modeling, inverse problems, and multiscale techniques.
-            My interests include flow matching, score-based modeling, generative priors, uncertainty-aware methods,
-            and scalable architectures for imaging.
-          </p>
-          <p>
-            I am especially interested in methods that connect elegant mathematical ideas with real-world scientific impact,
-            including medical imaging, geophysics, and physically-informed learning.
-          </p>
-        </div>
-      </div>
+        <article class="paper" data-category="efficient"><div class="paper-art multiscale" aria-hidden="true"><i></i><i></i><i></i><span>Coarse → Fine</span></div><div class="paper-body"><p class="paper-venue">TMLR · 2026</p><h3><a href="https://openreview.net/forum?id=HTQuEZwEHw">Multiscale Training of Convolutional Neural Networks</a></h3><p class="authors"><strong>S. Ahamed</strong>, N. Zakariaei, E. Haber, M. Eliasof</p><p>Reducing the computational cost of training image reconstruction networks through multiscale gradient estimation.</p><div class="paper-links"><a href="https://openreview.net/forum?id=HTQuEZwEHw">Paper ↗</a><a href="https://github.com/ahxmeds/multiscale-gradient-estimation">Code ↗</a></div></div></article>
+        <article class="paper" data-category="generative"><div class="paper-art flow" aria-hidden="true"><svg viewBox="0 0 180 130" fill="none"><path d="M12 25C70 25 70 105 168 35M12 45C65 45 100 5 168 55M12 65C85 65 85 85 168 75M12 85C80 85 80 35 168 95M12 105C65 105 100 65 168 115" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="25" r="3" fill="currentColor"/><circle cx="168" cy="35" r="3" fill="currentColor"/></svg><span>Noise → Structure</span></div><div class="paper-body"><p class="paper-venue">FOUNDATIONS OF DATA SCIENCE · 2026</p><h3><a href="https://doi.org/10.3934/fods.2026005">DAWN-FM: Data-Aware and Noise-Informed Flow Matching for Solving Inverse Problems</a></h3><p class="authors"><strong>S. Ahamed</strong>, E. Haber</p><p>Conditioning flow matching on measurements and noise to reconstruct images from incomplete or noisy observations.</p><div class="paper-links"><a href="https://doi.org/10.3934/fods.2026005">Paper ↗</a><a href="https://github.com/ahxmeds/DAWN-FM">Code ↗</a></div></div></article>
+        <article class="paper" data-category="generative"><div class="paper-art medical" aria-hidden="true"><div class="scan"><i></i></div><span>Image → Insight</span></div><div class="paper-body"><p class="paper-venue">COMPUTERIZED MEDICAL IMAGING AND GRAPHICS · 2025</p><h3><a href="https://doi.org/10.1016/j.compmedimag.2025.102615">IgCONDA-PET: Weakly Supervised PET Anomaly Detection</a></h3><p class="authors"><strong>S. Ahamed</strong>, A. Rahmim</p><p>Implicitly guided, attention-conditional counterfactual diffusion for detecting anomalies in PET images.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.compmedimag.2025.102615">Paper ↗</a><a href="https://github.com/ahxmeds/IgCONDA-PET">Code ↗</a></div></div></article>
+      </div><p class="research-note">Selected publications; see <a href="assets/Shadab_Ahamed_CV.pdf">my CV</a> or <a href="https://scholar.google.de/citations?user=1Q18o74AAAAJ&amp;hl=en">Google Scholar</a> for the broader publication list. Illustrations are conceptual.</p>
     </section>
-
-    <section id="research" class="section section-alt">
-      <div class="container">
-        <p class="section-label">Research</p>
-        <h2>Core research themes</h2>
-        <div class="cards three-up">
-          <article class="card">
-            <h3>Generative Modeling</h3>
-            <p>Flow matching, score-based models, latent generative priors, and efficient training methods for high-dimensional scientific data.</p>
-          </article>
-          <article class="card">
-            <h3>Inverse Problems</h3>
-            <p>Learning-based approaches for reconstructing hidden structure from indirect, noisy, and incomplete measurements.</p>
-          </article>
-          <article class="card">
-            <h3>Scientific AI</h3>
-            <p>Machine learning systems tailored to medical imaging, geophysical inversion, and physically motivated data regimes.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-label">Publications</p>
-            <h2>Selected papers</h2>
-          </div>
-          <div class="pub-filter" role="tablist" aria-label="Publication filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="ml">ML Theory</button>
-            <button class="filter-btn" data-filter="medical">Medical Imaging</button>
-            <button class="filter-btn" data-filter="geo">Geophysics</button>
-          </div>
-        </div>
-
-        <div class="publication-list">
-          <article class="publication card" data-category="ml">
-            <div class="pub-top">
-              <span class="pub-tag">ML Theory</span>
-              <span class="pub-year">2026</span>
-            </div>
-            <h3>Preconditioned Flow Matching for Scalable Generative Learning</h3>
-            <p class="pub-authors"><strong>Shadab Ahamed</strong>, Collaborator A, Collaborator B</p>
-            <p class="pub-venue">Under preparation / conference submission</p>
-            <p>
-              A project on improving stability and efficiency in flow matching through preconditioning and multiscale structure.
-            </p>
-            <div class="pub-links">
-              <a href="#">Paper</a>
-              <a href="#">Code</a>
-              <a href="#">Slides</a>
-            </div>
-          </article>
-
-          <article class="publication card" data-category="medical">
-            <div class="pub-top">
-              <span class="pub-tag">Medical Imaging</span>
-              <span class="pub-year">2025</span>
-            </div>
-            <h3>Deep Generative Priors for Medical Image Reconstruction</h3>
-            <p class="pub-authors"><strong>Shadab Ahamed</strong>, Collaborators</p>
-            <p class="pub-venue">Journal / Conference placeholder</p>
-            <p>
-              Research on deep priors and learned regularization for solving inverse problems in medical imaging.
-            </p>
-            <div class="pub-links">
-              <a href="#">Paper</a>
-              <a href="#">Code</a>
-              <a href="#">Poster</a>
-            </div>
-          </article>
-
-          <article class="publication card" data-category="geo">
-            <div class="pub-top">
-              <span class="pub-tag">Geophysics</span>
-              <span class="pub-year">2025</span>
-            </div>
-            <h3>AI for Geological and Geophysical Inversion</h3>
-            <p class="pub-authors"><strong>Shadab Ahamed</strong>, Collaborators</p>
-            <p class="pub-venue">Industry / academic collaboration</p>
-            <p>
-              Work on using modern ML methods to infer subsurface structures and improve mineral exploration workflows.
-            </p>
-            <div class="pub-links">
-              <a href="#">Summary</a>
-              <a href="#">Code</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <p class="section-label">Projects</p>
-        <h2>Current and recent work</h2>
-        <div class="cards three-up">
-          <article class="card">
-            <h3>Flow Matching for Scientific Data</h3>
-            <p>Developing efficient training procedures and principled formulations for generative models in structured domains.</p>
-          </article>
-          <article class="card">
-            <h3>Medical Imaging Reconstruction</h3>
-            <p>Applying learned priors and inverse problem methods to PET, CT, MRI, and related modalities.</p>
-          </article>
-          <article class="card">
-            <h3>Geoscience AI</h3>
-            <p>Designing AI systems for subsurface understanding, geological interpretation, and exploration-scale inversion.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="teaching" class="section">
-      <div class="container">
-        <p class="section-label">Teaching</p>
-        <h2>Courses and academic service</h2>
-        <div class="timeline">
-          <article class="timeline-item card">
-            <div>
-              <span class="timeline-year">2026</span>
-              <h3>EOSC 213 — Computational Methods for Geophysicists</h3>
-            </div>
-            <p>Instructor, University of British Columbia</p>
-          </article>
-          <article class="timeline-item card">
-            <div>
-              <span class="timeline-year">Earlier</span>
-              <h3>Teaching and Mentorship</h3>
-            </div>
-            <p>Add teaching assistant roles, mentoring, guest lectures, and curriculum work here.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="container contact-box">
-        <div>
-          <p class="section-label">Contact</p>
-          <h2>Let’s connect</h2>
-          <p>
-            For collaborations, research discussions, or speaking opportunities, feel free to reach out.
-          </p>
-        </div>
-        <div class="contact-links">
-          <a class="contact-link" href="mailto:your-email@domain.com">your-email@domain.com</a>
-          <a class="contact-link" href="https://github.com/ahxmeds" target="_blank" rel="noreferrer">github.com/ahxmeds</a>
-          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn profile</a>
-          <a class="contact-link" href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <p>© <span id="year"></span> Shadab Ahamed. All rights reserved.</p>
-      <p>Built for GitHub Pages.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <section id="experience"><div class="section-heading"><div><p class="eyebrow">THE JOURNEY SO FAR</p><h2>Experience<span>.</span></h2></div></div><div class="timeline">
+<article><p class="date">Jul 2026 — Present</p><div><h3>Research Scientist</h3><p class="institution">Huawei Canada · Graphics Technology Lab · Burnaby</p><p>Controllable video diffusion, model distillation, compact architectures, video super-resolution, and action-conditioned world models.</p></div></article>
+<article><p class="date">Sep 2025 — Jul 2026</p><div><h3>Postdoctoral Research Fellow</h3><p class="institution">University of British Columbia · Vancouver</p><p>Flow matching, representation geometry, and optimization dynamics with Dr. Eldad Haber. Designed and taught EOSC 213: Computational Methods in Geological Engineering.</p></div></article>
+<article><p class="date">Oct 2025 — Mar 2026</p><div><h3>AI Consultant</h3><p class="institution">Earth Dynamics AI</p><p>Generative 3D geological modeling and uncertainty-aware subsurface reconstruction from sparse measurements and geological constraints.</p></div></article>
+<article><p class="date">May 2022 — Apr 2023</p><div><h3>Mitacs Accelerate Fellow · PhD Research Intern</h3><p class="institution">Microsoft AI for Good Lab</p><p>Deep learning for automated lymphoma segmentation, PET/CT analysis, and generalization across cancer types. <a href="https://github.com/microsoft/lymphoma-segmentation-dnn">Project code ↗</a></p></div></article>
+</div></section>
+    <section id="education"><div class="section-heading"><div><p class="eyebrow">ACADEMIC FOUNDATIONS</p><h2>Education<span>.</span></h2></div></div><div class="timeline">
+<article><p class="date">Sep 2020 — Aug 2025</p><div><h3>PhD in Physics</h3><p class="institution">University of British Columbia</p><p>Advisor: Dr. Arman Rahmim.<br><a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0449724">Deep-learning-guided image generation, enhancement and analysis: with applications to nuclear medicine imaging ↗</a></p></div></article>
+<article><p class="date">Sep 2018 — Aug 2020</p><div><h3>MSc in Physics</h3><p class="institution">University of British Columbia</p><p>Advisor: Dr. David Jones.<br><a href="https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0394122">Towards engineering of the selective optical excitations in the topological insulator Bi₂Se₃ ↗</a></p></div></article>
+<article><p class="date">Aug 2014 — Apr 2018</p><div><h3>BSc (Research) · Physics</h3><p class="institution">Indian Institute of Science · Bangalore</p></div></article>
+</div></section>
+    <section id="service"><div class="section-heading"><div><p class="eyebrow">BEYOND RESEARCH</p><h2>Teaching & service<span>.</span></h2></div></div>
+<div class="service-grid"><div><h3>Teaching</h3><p>Instructor for EOSC 213 at UBC, covering numerical methods, optimization, differential equations, and scientific computing. Previously a teaching assistant for undergraduate physics courses.</p></div><div><h3>Peer review</h3><p>ICML 2026 (Gold Reviewer), ICLR 2025, NeurIPS 2025, MICCAI 2024 (Honorable Mention), ICIP 2024, and IEEE TRPMS.</p></div></div>
+</section>
+    <section id="contact" class="contact"><p class="eyebrow">LET’S CONNECT</p><h2>Good research starts<br>with a conversation<span>.</span></h2><p>For research discussions and collaboration, get in touch.</p><a class="email-link" href="mailto:shadab.ahamed@hotmail.com">shadab.ahamed@hotmail.com <span>↗</span></a></section>
+    <footer><span>© <span id="year">2026</span> Shadab Ahamed</span><a href="#about">Back to top ↑</a></footer>
+  </div>
+</main>
 </body>
 </html>

@@ -1,57 +1,23 @@
-# Personal Research Website
+# Shadab Ahamed — personal website
 
-This is a static academic website that can be hosted directly with **GitHub Pages**.
+A responsive academic website inspired by the profile-and-research layout of https://riccardodelutio.github.io/. Built with plain HTML, CSS, and JavaScript; no build step or dependencies.
 
-## Files
+## Preview
 
-- `index.html` — main page structure
-- `styles.css` — styling
-- `script.js` — mobile nav and publication filtering
-- `assets/` — place your CV PDF, headshot, and any extra files here
+Run `python3 -m http.server 8000` in this directory, then open http://localhost:8000.
 
-## How to host from GitHub
+## Edit
 
-### Option 1: User site (best)
-Create a repository named:
+- `index.html`: biography, research, experience, and contact links.
+- `styles.css`: layout, colors, and responsive styles.
+- `script.js`: research filters, theme preference, and navigation state.
+- The portrait uses the public GitHub avatar with an initials fallback. Replace the image URL with a local image in `assets/` to use a preferred portrait.
+- `assets/Shadab_Ahamed_CV.pdf`: downloadable CV supplied by Shadab; replace this file to update it.
 
-`ahxmeds.github.io`
+The supplied CV provides additional research, career, education, teaching, and service details. Content was also adapted from https://github.com/ahxmeds and the linked project READMEs. Selected papers are not a complete publication list. Publication illustrations are original conceptual graphics, not paper figures.
 
-Then upload these files to the root of that repo and push to GitHub.
-Your website will be served automatically at:
+## Publish to GitHub Pages
 
-`https://ahxmeds.github.io`
+For the address `https://ahxmeds.github.io/`, use a repository named `ahxmeds.github.io`. Push these files, then in repository **Settings → Pages**, select **Deploy from a branch**, the branch containing the site, and **/ (root)**. The site also works under a project repository path because asset links are relative.
 
-### Option 2: Project site
-Create any repo, for example:
-
-`research-website`
-
-Upload these files, then go to:
-
-- **Settings**
-- **Pages**
-- Under **Build and deployment**, choose **Deploy from a branch**
-- Select the `main` branch and `/root`
-
-Your site will appear at a URL like:
-
-`https://ahxmeds.github.io/research-website/`
-
-## What you should customize
-
-Open `index.html` and replace:
-
-- email address
-- Google Scholar link
-- LinkedIn link
-- paper titles, coauthors, and links
-- CV file path
-- any placeholder project text
-
-## Recommended additions
-
-Inside `assets/`, add:
-
-- `Shadab_Ahamed_CV.pdf`
-- profile picture, then update the hero/profile card if desired
-
+Nothing has been published automatically.
